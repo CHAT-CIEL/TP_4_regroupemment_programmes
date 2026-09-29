@@ -12,7 +12,7 @@ int Taille_variable() {
 	cout << sizeof(int);
 	cout << sizeof(float);
 	cout << sizeof(double);
-	return 0;
+	return ;
 }
 
 int Jeu_devinette()
@@ -322,7 +322,7 @@ int calc_caisse() {
 		cout << "Voulez vous effectuer une nouvelle estimation? Répondez par O pour oui ou N pour non : \n";
 		cin >> OuiNon;
 
-	} while (OuiNon != 'N' & OuiNon != 'n');
+	} while (OuiNon != 'N' && OuiNon != 'n');
 
 	//fin du programme
 	return 0;

@@ -8,10 +8,7 @@
 #include <stdio.h>
 #include "FonctionsProg.h"
 
-
 using namespace std;
-
-
 
 int main(void)
 {
@@ -32,9 +29,7 @@ int main(void)
 		cout << " - 5 : Taille des variables  \n";
 		cout << " - 6 : Jeu de devinette  \n \n";
 
-
 		//saisi du numéro de programe
-
 
 		cin >> Prog;
 
@@ -75,12 +70,5 @@ int main(void)
 
 		cin >> cont;
 
-	} while (cont != 'N');
-
-	
-
-	
-
+	} while (cont != 'N' && cont != 'n');
 }
-
-
