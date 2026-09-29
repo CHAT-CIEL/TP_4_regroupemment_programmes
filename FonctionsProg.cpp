@@ -12,6 +12,7 @@ int Taille_variable() {
 	cout << sizeof(int);
 	cout << sizeof(float);
 	cout << sizeof(double);
+	return 0;
 }
 
 int Jeu_devinette()
@@ -34,7 +35,7 @@ int Jeu_devinette()
 	//le programe choisi un nombre aléatoire
 
 	int nbordi = rand() % Max + 1;
-	
+
 
 
 	//début de boucle
@@ -65,7 +66,7 @@ int Jeu_devinette()
 
 	cout << "tu as Deviné!!!!!!!!!!!!";
 
-
+	return 0;
 }
 
 int estimation_cout_tel() {
@@ -107,7 +108,7 @@ int estimation_cout_tel() {
 
 	//Affichage d'un message d'accueil
 
-	cout << "Bienvenue dans l'estimateur de coût forfaitaire. \n";
+	cout << "Bienvenue dans l'estimateur de cout forfaitaire. \n";
 
 	do {
 
@@ -115,7 +116,7 @@ int estimation_cout_tel() {
 
 		//demande et saisie de la duréer d'appele en minutes par moi
 
-		cout << "Veuillez saisir votre durée d'appele en minute par moi: \n";
+		cout << "Veuillez saisir votre duree d'appele en minute par moi: \n";
 		cin >> MinAppeleMoi;
 
 
@@ -142,7 +143,7 @@ int estimation_cout_tel() {
 
 		//Demande si l'utilisateur veux effectuer une nouvelle estimation
 
-		cout << "Voulez vous effectuer une nouvelle estimation? Répondez par O pour oui ou N pour non : \n";
+		cout << "Voulez vous effectuer une nouvelle estimation? Repondez par O pour oui ou N pour non : \n";
 		cin >> OuiNon;
 
 
@@ -181,6 +182,7 @@ int cara_ascii() {
 
 	cout << hex << int(chara) << "\n";
 
+	return chara;
 }
 
 int table_ascii() {
@@ -194,10 +196,10 @@ int table_ascii() {
 
 	//demande de la plage de code ascii a convertir (de DebPlage a FinPlage)
 
-	cout << "écrivez le premier code ascii la plage de code a convertir.";
+	cout << "ecrivez le premier code ascii la plage de code a convertir.";
 	cin >> DebPlage;
 
-	cout << "écrivez le dernier code ascii la plage de code a convertir.";
+	cout << "ecrivez le dernier code ascii la plage de code a convertir.";
 	cin >> FinPlage;
 
 
@@ -219,7 +221,7 @@ int table_ascii() {
 
 	} while (DebPlage != FinPlage + 1);
 
-
+	return 0;
 
 }
 
