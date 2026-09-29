@@ -6,7 +6,7 @@
 using namespace std;
 
 
-int Taille_variable() {
+void Taille_variable() {
 	cout << sizeof(char);
 	cout << sizeof(bool);
 	cout << sizeof(int);
@@ -15,7 +15,7 @@ int Taille_variable() {
 	return ;
 }
 
-int Jeu_devinette()
+void Jeu_devinette()
 {
 
 	//definition de variable
@@ -66,10 +66,10 @@ int Jeu_devinette()
 
 	cout << "tu as Deviné!!!!!!!!!!!!";
 
-	return 0;
+	return ;
 }
 
-int estimation_cout_tel() {
+void estimation_cout_tel() {
 
 	//Initialisation des constantes (Tarfifs forfait)
 
@@ -152,10 +152,10 @@ int estimation_cout_tel() {
 
 
 	//fermeture du programme
-	return 0;
+	return ;
 }
 
-int cara_ascii() {
+void cara_ascii() {
 
 
 
@@ -182,10 +182,10 @@ int cara_ascii() {
 
 	cout << hex << int(chara) << "\n";
 
-	return chara;
+	return ;
 }
 
-int table_ascii() {
+void table_ascii() {
 
 	//création de variable A, B
 
@@ -221,11 +221,11 @@ int table_ascii() {
 
 	} while (DebPlage != FinPlage + 1);
 
-	return 0;
+	return ;
 
 }
 
-int calc_caisse() {
+void calc_caisse() {
 	//Initialisation des variable 1c 2c ... 2e
 
 	float unC;
@@ -325,6 +325,6 @@ int calc_caisse() {
 	} while (OuiNon != 'N' && OuiNon != 'n');
 
 	//fin du programme
-	return 0;
+	return ;
 
 }
