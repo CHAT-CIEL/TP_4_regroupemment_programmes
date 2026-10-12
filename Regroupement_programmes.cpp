@@ -64,7 +64,7 @@ int main(void)
 
 		cout << "\n";
 
-		//propose de relancer un programe ou de quiter le menu
+		//propose de relancer un programe ou de quiter le menu.
 
 		cout << "vouler vous relancer un nouveau programe? entrer O pour oui et N pour non : ";
 
